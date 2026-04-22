@@ -1,0 +1,38 @@
+{
+  "Parent Outreach": [
+    [
+      "Parent ID",
+      "Parent Name",
+      "Student Name",
+      "Collected Fields",
+      "Outreach Status",
+      "Confidence",
+      "Last Action Taken",
+      "Next Recommended Action",
+      "Timestamp",
+      "Attempt Number",
+      "Channel",
+      "Validation Flags",
+      "Notes"
+    ]
+  ],
+  "WhatsApp Log": [
+    [
+      "Timestamp",
+      "Parent ID",
+      "Parent Name",
+      "Phone",
+      "Message",
+      "Status"
+    ]
+  ],
+  "Audit Log": [
+    [
+      "Timestamp",
+      "Action",
+      "Parent ID",
+      "Details",
+      "Status"
+    ]
+  ]
+}

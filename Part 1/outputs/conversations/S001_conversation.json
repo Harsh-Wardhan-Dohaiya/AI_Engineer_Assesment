@@ -1,0 +1,71 @@
+{
+  "student_id": "S001",
+  "timestamp": "2026-04-22T02:42:32.095102",
+  "result": {
+    "status": "human_review",
+    "confidence": 0.4,
+    "collected_fields": {
+      "email": "abc@gmail.com",
+      "mobile_phone": "8657764575"
+    },
+    "notes": "Escalated to human. Collected 2/6 fields."
+  },
+  "conversation": [
+    {
+      "role": "agent",
+      "content": "Hi Sarah Johnson! 👋 This is Alex from Bright Futures Academy.\n\nWe're setting up a group event for Emma Johnson and need a few quick details from you. It'll only take a minute!"
+    },
+    {
+      "role": "agent",
+      "content": "Could you please share your email address? 📧"
+    },
+    {
+      "role": "parent",
+      "content": "Abc@gmail.com"
+    },
+    {
+      "role": "agent",
+      "content": "Got it, thanks! ✅"
+    },
+    {
+      "role": "agent",
+      "content": "What's the best mobile number to reach you? 📱"
+    },
+    {
+      "role": "parent",
+      "content": "8657764575"
+    },
+    {
+      "role": "agent",
+      "content": "Got it, thanks! ✅"
+    },
+    {
+      "role": "agent",
+      "content": "Which school does Emma Johnson attend? 🏫"
+    },
+    {
+      "role": "parent",
+      "content": "Chfjcjf"
+    },
+    {
+      "role": "agent",
+      "content": "Could you repeat the school name for Emma Johnson? For example: Lincoln Elementary School"
+    },
+    {
+      "role": "parent",
+      "content": "Chfjcjf"
+    },
+    {
+      "role": "agent",
+      "content": "Could you repeat the school name for Emma Johnson? For example: Lincoln Elementary School"
+    },
+    {
+      "role": "parent",
+      "content": "Dps"
+    },
+    {
+      "role": "agent",
+      "content": "Thank you for your patience! 🙏 I'm having a little difficulty — let me connect you with one of our team members who will reach out shortly. Have a great day!"
+    }
+  ]
+}
